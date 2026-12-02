@@ -1,0 +1,20 @@
+{
+  "env": "overcooked",
+  "exp_name": "cramped_room_case3",
+  "paradigm": "central_credit",
+  "layout": "cramped_room",
+  "episode_horizon": 400,
+  "p0_agent": "ProAgent",
+  "p1_agent": "Greedy",
+  "num_agents": 2,
+  "num_iterations": 5,
+  "trajectories_per_iteration": 3,
+  "max_workers": 1,
+  "experiment_dir": "./experiments",
+  "checkpoint_dir": "./ckpt_policy",
+  "llm": "gpt-4o-mini",
+  "log_level": "INFO",
+  "fact_checker_enabled": true,
+  "fact_checker_model": "qwen38-27b",
+  "fact_checker_agent": "agent_0"
+}

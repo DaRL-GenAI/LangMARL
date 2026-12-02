@@ -1,0 +1,15 @@
+{
+  "agent": "agent_0",
+  "original_feedback": "Agent 0 added at least two onions.",
+  "checks": [
+    {
+      "text": "Agent 0 added at least two onions",
+      "metric": "onions_added",
+      "operator": ">=",
+      "threshold": 2,
+      "actual": 1,
+      "status": "Contradicted"
+    }
+  ],
+  "checked_feedback": "CONTRADICTED: Agent 0 added at least two onions (observed onions_added=1; do not reinforce this claim)."
+}

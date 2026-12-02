@@ -1,0 +1,15 @@
+{
+  "agent": "agent_0",
+  "original_feedback": "Agent 0 added onions to the pot.",
+  "checks": [
+    {
+      "text": "Agent 0 added onions to the pot",
+      "metric": "onions_added",
+      "operator": ">=",
+      "threshold": 1,
+      "actual": 0,
+      "status": "Contradicted"
+    }
+  ],
+  "checked_feedback": "CONTRADICTED: Agent 0 added onions to the pot (observed onions_added=0; do not reinforce this claim)."
+}

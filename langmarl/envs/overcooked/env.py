@@ -159,6 +159,20 @@ class OvercookedEnv(BaseEnvironment):
 
                 obs, reward, done, _env_info = self.env.step(joint_action)
                 total_reward += reward
+                event_snapshot = {
+                    "timestep": t,
+                    "players": [
+                        {
+                            "player": idx,
+                            "position": list(player.position),
+                            "held_object": (
+                                player.held_object.name,
+                                if player.held_object else None
+                            ),
+                        }
+                        for idx, player in enumerate(self.env.state.players)
+                    ],
+                }
 
                 transitions.append({
                     "timestep": t,
@@ -168,6 +182,7 @@ class OvercookedEnv(BaseEnvironment):
                     "instant_reward": reward,
                     "cumulative_reward": total_reward,
                     "done": done,
+                    "event_snapshot": event_snapshot,
                 })
 
                 if done:

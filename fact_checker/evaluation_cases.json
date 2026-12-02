@@ -1,0 +1,37 @@
+[
+  {
+    "id": "case_001",
+    "feedback": "Agent 0 added onions to the pot.",
+    "counts": {"onions_added": 0},
+    "complete_metrics": ["onions_added"],
+    "expected": "Contradicted"
+  },
+  {
+    "id": "case_002",
+    "feedback": "Agent 0 delivered a soup.",
+    "counts": {"soups_delivered": 1},
+    "complete_metrics": ["soups_delivered"],
+    "expected": "Supported"
+  },
+  {
+    "id": "case_003",
+    "feedback": "Agent 0 demonstrated excellent teamwork.",
+    "counts": {},
+    "complete_metrics": [],
+    "expected": "Unclear"
+  },
+  {
+    "id": "case_004",
+    "feedback": "Agent 0 added at least two onions.",
+    "counts": {"onions_added": 1},
+    "complete_metrics": ["onions_added"],
+    "expected": "Contradicted"
+  },
+  {
+    "id": "case_005",
+    "feedback": "Agent 0 delivered two soups.",
+    "counts": {"soups_delivered": 2},
+    "complete_metrics": ["soups_delivered"],
+    "expected": "Supported"
+  }
+]
