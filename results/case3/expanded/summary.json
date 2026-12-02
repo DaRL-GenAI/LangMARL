@@ -1,0 +1,55 @@
+{
+  "model": "qwen38-27b",
+  "dataset": "synthetic controlled evidence",
+  "cases": 40,
+  "gold_claims": 45,
+  "correct_claims": 43,
+  "claim_accuracy": 0.9555555555555556,
+  "supported_claims": 14,
+  "false_removals": 0,
+  "false_removal_rate": 0.0,
+  "missing_claims": 0,
+  "extra_claims": 0,
+  "api_failures": [
+    {
+      "case_id": "expanded_023",
+      "error": "AttributeError: 'NoneType' object has no attribute 'strip'"
+    },
+    {
+      "case_id": "expanded_025",
+      "error": "JSONDecodeError: Expecting ':' delimiter: line 1 column 5 (char 4)"
+    }
+  ],
+  "by_category": {
+    "contradicted": {
+      "claims": 8,
+      "correct": 8
+    },
+    "missing_evidence": {
+      "claims": 5,
+      "correct": 5
+    },
+    "multiple_claims": {
+      "claims": 10,
+      "correct": 10
+    },
+    "numerical": {
+      "claims": 8,
+      "correct": 7
+    },
+    "supported": {
+      "claims": 8,
+      "correct": 8
+    },
+    "unclear": {
+      "claims": 6,
+      "correct": 5
+    }
+  },
+  "supported_precision": 1.0,
+  "supported_recall": 1.0,
+  "contradicted_precision": 1.0,
+  "contradicted_recall": 0.9444444444444444,
+  "unclear_precision": 1.0,
+  "unclear_recall": 0.9230769230769231
+}

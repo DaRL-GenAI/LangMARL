@@ -139,6 +139,9 @@ class OvercookedConfig(BaseConfig):
     belief_revision: bool = True
     retrieval_method: str = "recent"
     retrieval_k: int = 3
+    fact_checker_enabled: bool = False
+    fact_checker_model: str = "gpt-4o-mini"
+    fact_checker_agent: str = "agent_0"
 
     def __post_init__(self):
         super().__post_init__()

@@ -1,0 +1,15 @@
+{
+  "agent": "agent_0",
+  "original_feedback": "Agent 0 demonstrated excellent teamwork.",
+  "checks": [
+    {
+      "text": "Agent 0 demonstrated excellent teamwork",
+      "metric": null,
+      "operator": null,
+      "threshold": null,
+      "actual": null,
+      "status": "Unclear"
+    }
+  ],
+  "checked_feedback": "UNCLEAR / UNVERIFIED: Agent 0 demonstrated excellent teamwork (do not treat as positive evidence)."
+}

@@ -1,0 +1,46 @@
+case_id,category,claim_number,gold_text,gold,predicted,predicted_text,correct,matched
+expanded_001,supported,1,Agent 0 added onions to the pot.,Supported,Supported,Agent 0 added onions to the pot,True,True
+expanded_002,supported,1,Agent 0 added onions to the pot.,Supported,Supported,Agent 0 added onions to the pot,True,True
+expanded_003,supported,1,Agent 0 delivered soups.,Supported,Supported,Agent 0 delivered soups,True,True
+expanded_004,supported,1,Agent 0 delivered soups.,Supported,Supported,Agent 0 delivered soups,True,True
+expanded_005,supported,1,Agent 0 picked up soups.,Supported,Supported,Agent 0 picked up soups,True,True
+expanded_006,supported,1,Agent 0 picked up soups.,Supported,Supported,Agent 0 picked up soups,True,True
+expanded_007,supported,1,Agent 0 filled the pot.,Supported,Supported,Agent 0 filled the pot,True,True
+expanded_008,supported,1,Agent 0 filled the pot.,Supported,Supported,Agent 0 filled the pot,True,True
+expanded_009,contradicted,1,Agent 0 added onions to the pot.,Contradicted,Contradicted,Agent 0 added onions to the pot,True,True
+expanded_010,contradicted,1,Agent 0 added onions to the pot.,Contradicted,Contradicted,Agent 0 added onions to the pot,True,True
+expanded_011,contradicted,1,Agent 0 delivered soups.,Contradicted,Contradicted,Agent 0 delivered soups,True,True
+expanded_012,contradicted,1,Agent 0 delivered soups.,Contradicted,Contradicted,Agent 0 delivered soups,True,True
+expanded_013,contradicted,1,Agent 0 picked up soups.,Contradicted,Contradicted,Agent 0 picked up soups,True,True
+expanded_014,contradicted,1,Agent 0 picked up soups.,Contradicted,Contradicted,Agent 0 picked up soups,True,True
+expanded_015,contradicted,1,Agent 0 filled the pot.,Contradicted,Contradicted,Agent 0 filled the pot,True,True
+expanded_016,contradicted,1,Agent 0 filled the pot.,Contradicted,Contradicted,Agent 0 filled the pot.,True,True
+expanded_017,numerical,1,Agent 0 contributed at least 2 onions to the pot.,Contradicted,Contradicted,Agent 0 contributed at least 2 onions to the pot.,True,True
+expanded_018,numerical,1,Agent 0 contributed at least 2 onions to the pot.,Supported,Supported,Agent 0 contributed at least 2 onions to the pot.,True,True
+expanded_019,numerical,1,Agent 0 contributed at least 4 onions to the pot.,Contradicted,Contradicted,Agent 0 contributed at least 4 onions to the pot.,True,True
+expanded_020,numerical,1,Agent 0 contributed at least 1 onions to the pot.,Contradicted,Contradicted,Agent 0 contributed at least 1 onions to the pot.,True,True
+expanded_021,numerical,1,Agent 0 delivered at least 2 soups.,Contradicted,Contradicted,Agent 0 delivered at least 2 soups.,True,True
+expanded_022,numerical,1,Agent 0 delivered at least 2 soups.,Supported,Supported,Agent 0 delivered at least 2 soups.,True,True
+expanded_023,numerical,1,Agent 0 delivered at least 4 soups.,Contradicted,APIError,,False,False
+expanded_024,numerical,1,Agent 0 delivered at least 1 soups.,Contradicted,Contradicted,Agent 0 delivered at least 1 soups.,True,True
+expanded_025,unclear,1,Agent 0 showed excellent teamwork.,Unclear,APIError,,False,False
+expanded_026,unclear,1,Agent 0 was a natural leader.,Unclear,Unclear,Agent 0 was a natural leader,True,True
+expanded_027,unclear,1,Agent 0 demonstrated strong coordination.,Unclear,Unclear,Agent 0 demonstrated strong coordination,True,True
+expanded_028,unclear,1,Agent 0 was very helpful overall.,Unclear,Unclear,Agent 0 was very helpful overall,True,True
+expanded_029,unclear,1,Agent 0 displayed outstanding judgment.,Unclear,Unclear,Agent 0 displayed outstanding judgment,True,True
+expanded_030,unclear,1,Agent 0 maintained great morale.,Unclear,Unclear,Agent 0 maintained great morale.,True,True
+expanded_031,missing_evidence,1,Agent 0 added onions to the pot.,Unclear,Unclear,Agent 0 added onions to the pot,True,True
+expanded_032,missing_evidence,1,Agent 0 delivered a soup.,Unclear,Unclear,Agent 0 delivered a soup,True,True
+expanded_033,missing_evidence,1,Agent 0 picked up soup.,Unclear,Unclear,Agent 0 picked up soup,True,True
+expanded_034,missing_evidence,1,Agent 0 completed a useful handoff.,Unclear,Unclear,Agent 0 completed a useful handoff,True,True
+expanded_035,missing_evidence,1,Agent 0 filled the pot.,Unclear,Unclear,Agent 0 filled the pot,True,True
+expanded_036,multiple_claims,1,Agent 0 added onions to the pot,Contradicted,Contradicted,Agent 0 added onions to the pot,True,True
+expanded_036,multiple_claims,2,Agent 0 delivered a soup,Supported,Supported,agent 0 delivered a soup,True,True
+expanded_037,multiple_claims,1,Agent 0 delivered a soup,Contradicted,Contradicted,Agent 0 delivered a soup,True,True
+expanded_037,multiple_claims,2,Agent 0 picked up soup,Supported,Supported,agent 0 picked up soup,True,True
+expanded_038,multiple_claims,1,Agent 0 added onions to the pot,Supported,Supported,Agent 0 added onions to the pot,True,True
+expanded_038,multiple_claims,2,Agent 0 showed excellent teamwork,Unclear,Unclear,agent 0 showed excellent teamwork,True,True
+expanded_039,multiple_claims,1,Agent 0 filled the pot,Contradicted,Contradicted,Agent 0 filled the pot,True,True
+expanded_039,multiple_claims,2,Agent 0 delivered a soup,Contradicted,Contradicted,agent 0 delivered a soup,True,True
+expanded_040,multiple_claims,1,Agent 0 delivered a soup,Supported,Supported,Agent 0 delivered a soup,True,True
+expanded_040,multiple_claims,2,Agent 0 showed excellent teamwork,Unclear,Unclear,agent 0 showed excellent teamwork,True,True

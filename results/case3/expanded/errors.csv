@@ -1,0 +1,3 @@
+case_id,category,claim_number,gold_text,gold,predicted,predicted_text,correct,matched
+expanded_023,numerical,1,Agent 0 delivered at least 4 soups.,Contradicted,APIError,,False,False
+expanded_025,unclear,1,Agent 0 showed excellent teamwork.,Unclear,APIError,,False,False

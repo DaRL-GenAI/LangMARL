@@ -1,0 +1,15 @@
+{
+  "agent": "agent_0",
+  "original_feedback": "Agent 0 delivered two soups.",
+  "checks": [
+    {
+      "text": "Agent 0 delivered two soups",
+      "metric": "soups_delivered",
+      "operator": "==",
+      "threshold": 2,
+      "actual": 2,
+      "status": "Supported"
+    }
+  ],
+  "checked_feedback": "SUPPORTED: Agent 0 delivered two soups (observed soups_delivered=2)."
+}

@@ -1,0 +1,6 @@
+id,expected,predicted,correct
+case_001,Contradicted,Contradicted,True
+case_002,Supported,Supported,True
+case_003,Unclear,Unclear,True
+case_004,Contradicted,Contradicted,True
+case_005,Supported,Supported,True

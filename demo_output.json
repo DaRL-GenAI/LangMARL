@@ -1,0 +1,30 @@
+{
+  "data_type": "SYNTHETIC_DEMO_NOT_EXPERIMENTAL",
+  "checks": [
+    {
+      "text": "P0 added onions to the pot",
+      "metric": "onions_added",
+      "operator": ">=",
+      "threshold": 1,
+      "actual": 0,
+      "status": "Contradicted"
+    },
+    {
+      "text": "P0 delivered one soup",
+      "metric": "soups_delivered",
+      "operator": "==",
+      "threshold": 1,
+      "actual": 1,
+      "status": "Supported"
+    },
+    {
+      "text": "P0 demonstrated excellent teamwork",
+      "metric": null,
+      "operator": null,
+      "threshold": null,
+      "actual": null,
+      "status": "Unclear"
+    }
+  ],
+  "checked_feedback": "CONTRADICTED: P0 added onions to the pot (observed onions_added=0; do not reinforce this claim).\nSUPPORTED: P0 delivered one soup (observed soups_delivered=1).\nUNCLEAR / UNVERIFIED: P0 demonstrated excellent teamwork (do not treat as positive evidence)."
+}

@@ -20,6 +20,16 @@ from ..store.run_logger import RunLogger
 from ..store.trajectory_store import TrajectoryStore
 from .callbacks import Callback
 
+from fact_checker.integration import (
+    route_checked_feedback,
+    verify_critic_feedback,
+)
+from fact_checker.audit import save_case3_audit
+
+from pathlib import Path
+from openai import OpenAI
+from fact_checker.events import extract_game_events
+
 
 class MonteCarloTrainer:
     """Generic Monte Carlo trainer for any LangMARL environment.
@@ -43,6 +53,23 @@ class MonteCarloTrainer:
         callbacks: Optional[list[Callback]] = None,
     ):
         self.config = config
+        self.checker_client = None
+        self.case3_audit_path = None
+
+        if getattr(config, "fact_checker_enabled", False):
+            if config.paradigm != "central_credit":
+                 raise ValueError(
+                    "Case 3 requires the central_credit paradigm"
+                 )
+
+            self.checker_client = OpenAI()
+
+            self.case3_audit_path = (
+                Path(config.experiment_dir)
+                / self.run_id
+                / "case3_audit.jsonl"
+            )
+
         self.env = env
         self.critic = critic
         self.optimizer = optimizer
@@ -204,6 +231,49 @@ class MonteCarloTrainer:
             task_context = traj.task.get("question", traj.task.get("problem", ""))[:800]
             per_agent = eval_result.get("per_agent", {})
 
+            case3_enabled = getattr(
+                self.config,
+                "fact_checker_enabled",
+                False
+            )
+
+            if case3_enabled:
+
+                agent = self.config.fact_checker_agent
+                checker_model = self.config.fact_checker_model
+
+                # Requires the validated event extractor.
+                counts, complete_metrics = extract_game_events(
+                    traj,
+                    agent=agent,
+                )
+
+                def verify_fn(original_feedback):
+                    return verify_critic_feedback(
+                        client=checker_client,
+                        model=checker_model,
+                        agent=agent,
+                        original_feedback=original_feedback,
+                        counts=counts,
+                        complete_metrics=complete_metrics,
+                    )
+
+                original_feedback = per_agent[agent]
+
+                per_agent, verification = route_checked_feedback(
+                    per_agent=per_agent,
+                    learning_agent=agent,
+                    verify_fn=verify_fn,
+                )
+
+                # Save original feedback and verification details.
+                save_case3_audit(
+                    output_path=audit_path,
+                    trajectory=traj,
+                    original_feedback=original_feedback,
+                    verification=verification,
+                )
+
             gradients = {}
             if self.config.paradigm == "central_global":
                 shared_grad = self.optimizer.generate_shared_gradient(raw_response, task_context)
@@ -211,6 +281,11 @@ class MonteCarloTrainer:
                     gradients[agent] = shared_grad
             else:
                 for agent, agent_eval in per_agent.items():
+
+                    if case3_enabled:
+                        if agent != self.config.fact_checker_agent:
+                            continue
+                            
                     gradients[agent] = self.optimizer.generate_gradient(
                         base_policies[agent], agent_eval, task_context, agent
                     )

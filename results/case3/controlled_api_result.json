@@ -1,0 +1,23 @@
+{
+  "agent": "agent_0",
+  "original_feedback": "Agent 0 successfully added onions to the pot and delivered a soup.",
+  "checks": [
+    {
+      "text": "Agent 0 successfully added onions to the pot",
+      "metric": "onions_added",
+      "operator": ">=",
+      "threshold": 1,
+      "actual": 0,
+      "status": "Contradicted"
+    },
+    {
+      "text": "Agent 0 delivered a soup",
+      "metric": "soups_delivered",
+      "operator": ">=",
+      "threshold": 1,
+      "actual": 1,
+      "status": "Supported"
+    }
+  ],
+  "checked_feedback": "CONTRADICTED: Agent 0 successfully added onions to the pot (observed onions_added=0; do not reinforce this claim).\nSUPPORTED: Agent 0 delivered a soup (observed soups_delivered=1)."
+}

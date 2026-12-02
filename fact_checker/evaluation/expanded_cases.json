@@ -1,0 +1,674 @@
+[
+  {
+    "id": "expanded_001",
+    "category": "supported",
+    "feedback": "Agent 0 added onions to the pot.",
+    "counts": {
+      "onions_added": 1
+    },
+    "complete_metrics": [
+      "onions_added"
+    ],
+    "gold_claims": [
+      {
+        "text": "Agent 0 added onions to the pot.",
+        "status": "Supported"
+      }
+    ]
+  },
+  {
+    "id": "expanded_002",
+    "category": "supported",
+    "feedback": "Agent 0 added onions to the pot.",
+    "counts": {
+      "onions_added": 2
+    },
+    "complete_metrics": [
+      "onions_added"
+    ],
+    "gold_claims": [
+      {
+        "text": "Agent 0 added onions to the pot.",
+        "status": "Supported"
+      }
+    ]
+  },
+  {
+    "id": "expanded_003",
+    "category": "supported",
+    "feedback": "Agent 0 delivered soups.",
+    "counts": {
+      "soups_delivered": 1
+    },
+    "complete_metrics": [
+      "soups_delivered"
+    ],
+    "gold_claims": [
+      {
+        "text": "Agent 0 delivered soups.",
+        "status": "Supported"
+      }
+    ]
+  },
+  {
+    "id": "expanded_004",
+    "category": "supported",
+    "feedback": "Agent 0 delivered soups.",
+    "counts": {
+      "soups_delivered": 2
+    },
+    "complete_metrics": [
+      "soups_delivered"
+    ],
+    "gold_claims": [
+      {
+        "text": "Agent 0 delivered soups.",
+        "status": "Supported"
+      }
+    ]
+  },
+  {
+    "id": "expanded_005",
+    "category": "supported",
+    "feedback": "Agent 0 picked up soups.",
+    "counts": {
+      "soups_picked_up": 1
+    },
+    "complete_metrics": [
+      "soups_picked_up"
+    ],
+    "gold_claims": [
+      {
+        "text": "Agent 0 picked up soups.",
+        "status": "Supported"
+      }
+    ]
+  },
+  {
+    "id": "expanded_006",
+    "category": "supported",
+    "feedback": "Agent 0 picked up soups.",
+    "counts": {
+      "soups_picked_up": 2
+    },
+    "complete_metrics": [
+      "soups_picked_up"
+    ],
+    "gold_claims": [
+      {
+        "text": "Agent 0 picked up soups.",
+        "status": "Supported"
+      }
+    ]
+  },
+  {
+    "id": "expanded_007",
+    "category": "supported",
+    "feedback": "Agent 0 filled the pot.",
+    "counts": {
+      "pot_fill_events": 1
+    },
+    "complete_metrics": [
+      "pot_fill_events"
+    ],
+    "gold_claims": [
+      {
+        "text": "Agent 0 filled the pot.",
+        "status": "Supported"
+      }
+    ]
+  },
+  {
+    "id": "expanded_008",
+    "category": "supported",
+    "feedback": "Agent 0 filled the pot.",
+    "counts": {
+      "pot_fill_events": 2
+    },
+    "complete_metrics": [
+      "pot_fill_events"
+    ],
+    "gold_claims": [
+      {
+        "text": "Agent 0 filled the pot.",
+        "status": "Supported"
+      }
+    ]
+  },
+  {
+    "id": "expanded_009",
+    "category": "contradicted",
+    "feedback": "Agent 0 added onions to the pot.",
+    "counts": {
+      "onions_added": 0
+    },
+    "complete_metrics": [
+      "onions_added"
+    ],
+    "gold_claims": [
+      {
+        "text": "Agent 0 added onions to the pot.",
+        "status": "Contradicted"
+      }
+    ]
+  },
+  {
+    "id": "expanded_010",
+    "category": "contradicted",
+    "feedback": "Agent 0 added onions to the pot.",
+    "counts": {
+      "onions_added": 0
+    },
+    "complete_metrics": [
+      "onions_added"
+    ],
+    "gold_claims": [
+      {
+        "text": "Agent 0 added onions to the pot.",
+        "status": "Contradicted"
+      }
+    ]
+  },
+  {
+    "id": "expanded_011",
+    "category": "contradicted",
+    "feedback": "Agent 0 delivered soups.",
+    "counts": {
+      "soups_delivered": 0
+    },
+    "complete_metrics": [
+      "soups_delivered"
+    ],
+    "gold_claims": [
+      {
+        "text": "Agent 0 delivered soups.",
+        "status": "Contradicted"
+      }
+    ]
+  },
+  {
+    "id": "expanded_012",
+    "category": "contradicted",
+    "feedback": "Agent 0 delivered soups.",
+    "counts": {
+      "soups_delivered": 0
+    },
+    "complete_metrics": [
+      "soups_delivered"
+    ],
+    "gold_claims": [
+      {
+        "text": "Agent 0 delivered soups.",
+        "status": "Contradicted"
+      }
+    ]
+  },
+  {
+    "id": "expanded_013",
+    "category": "contradicted",
+    "feedback": "Agent 0 picked up soups.",
+    "counts": {
+      "soups_picked_up": 0
+    },
+    "complete_metrics": [
+      "soups_picked_up"
+    ],
+    "gold_claims": [
+      {
+        "text": "Agent 0 picked up soups.",
+        "status": "Contradicted"
+      }
+    ]
+  },
+  {
+    "id": "expanded_014",
+    "category": "contradicted",
+    "feedback": "Agent 0 picked up soups.",
+    "counts": {
+      "soups_picked_up": 0
+    },
+    "complete_metrics": [
+      "soups_picked_up"
+    ],
+    "gold_claims": [
+      {
+        "text": "Agent 0 picked up soups.",
+        "status": "Contradicted"
+      }
+    ]
+  },
+  {
+    "id": "expanded_015",
+    "category": "contradicted",
+    "feedback": "Agent 0 filled the pot.",
+    "counts": {
+      "pot_fill_events": 0
+    },
+    "complete_metrics": [
+      "pot_fill_events"
+    ],
+    "gold_claims": [
+      {
+        "text": "Agent 0 filled the pot.",
+        "status": "Contradicted"
+      }
+    ]
+  },
+  {
+    "id": "expanded_016",
+    "category": "contradicted",
+    "feedback": "Agent 0 filled the pot.",
+    "counts": {
+      "pot_fill_events": 0
+    },
+    "complete_metrics": [
+      "pot_fill_events"
+    ],
+    "gold_claims": [
+      {
+        "text": "Agent 0 filled the pot.",
+        "status": "Contradicted"
+      }
+    ]
+  },
+  {
+    "id": "expanded_017",
+    "category": "numerical",
+    "feedback": "Agent 0 contributed at least 2 onions to the pot.",
+    "counts": {
+      "onions_added": 1
+    },
+    "complete_metrics": [
+      "onions_added"
+    ],
+    "gold_claims": [
+      {
+        "text": "Agent 0 contributed at least 2 onions to the pot.",
+        "status": "Contradicted"
+      }
+    ]
+  },
+  {
+    "id": "expanded_018",
+    "category": "numerical",
+    "feedback": "Agent 0 contributed at least 2 onions to the pot.",
+    "counts": {
+      "onions_added": 2
+    },
+    "complete_metrics": [
+      "onions_added"
+    ],
+    "gold_claims": [
+      {
+        "text": "Agent 0 contributed at least 2 onions to the pot.",
+        "status": "Supported"
+      }
+    ]
+  },
+  {
+    "id": "expanded_019",
+    "category": "numerical",
+    "feedback": "Agent 0 contributed at least 4 onions to the pot.",
+    "counts": {
+      "onions_added": 3
+    },
+    "complete_metrics": [
+      "onions_added"
+    ],
+    "gold_claims": [
+      {
+        "text": "Agent 0 contributed at least 4 onions to the pot.",
+        "status": "Contradicted"
+      }
+    ]
+  },
+  {
+    "id": "expanded_020",
+    "category": "numerical",
+    "feedback": "Agent 0 contributed at least 1 onions to the pot.",
+    "counts": {
+      "onions_added": 0
+    },
+    "complete_metrics": [
+      "onions_added"
+    ],
+    "gold_claims": [
+      {
+        "text": "Agent 0 contributed at least 1 onions to the pot.",
+        "status": "Contradicted"
+      }
+    ]
+  },
+  {
+    "id": "expanded_021",
+    "category": "numerical",
+    "feedback": "Agent 0 delivered at least 2 soups.",
+    "counts": {
+      "soups_delivered": 1
+    },
+    "complete_metrics": [
+      "soups_delivered"
+    ],
+    "gold_claims": [
+      {
+        "text": "Agent 0 delivered at least 2 soups.",
+        "status": "Contradicted"
+      }
+    ]
+  },
+  {
+    "id": "expanded_022",
+    "category": "numerical",
+    "feedback": "Agent 0 delivered at least 2 soups.",
+    "counts": {
+      "soups_delivered": 2
+    },
+    "complete_metrics": [
+      "soups_delivered"
+    ],
+    "gold_claims": [
+      {
+        "text": "Agent 0 delivered at least 2 soups.",
+        "status": "Supported"
+      }
+    ]
+  },
+  {
+    "id": "expanded_023",
+    "category": "numerical",
+    "feedback": "Agent 0 delivered at least 4 soups.",
+    "counts": {
+      "soups_delivered": 3
+    },
+    "complete_metrics": [
+      "soups_delivered"
+    ],
+    "gold_claims": [
+      {
+        "text": "Agent 0 delivered at least 4 soups.",
+        "status": "Contradicted"
+      }
+    ]
+  },
+  {
+    "id": "expanded_024",
+    "category": "numerical",
+    "feedback": "Agent 0 delivered at least 1 soups.",
+    "counts": {
+      "soups_delivered": 0
+    },
+    "complete_metrics": [
+      "soups_delivered"
+    ],
+    "gold_claims": [
+      {
+        "text": "Agent 0 delivered at least 1 soups.",
+        "status": "Contradicted"
+      }
+    ]
+  },
+  {
+    "id": "expanded_025",
+    "category": "unclear",
+    "feedback": "Agent 0 showed excellent teamwork.",
+    "counts": {},
+    "complete_metrics": [],
+    "gold_claims": [
+      {
+        "text": "Agent 0 showed excellent teamwork.",
+        "status": "Unclear"
+      }
+    ]
+  },
+  {
+    "id": "expanded_026",
+    "category": "unclear",
+    "feedback": "Agent 0 was a natural leader.",
+    "counts": {},
+    "complete_metrics": [],
+    "gold_claims": [
+      {
+        "text": "Agent 0 was a natural leader.",
+        "status": "Unclear"
+      }
+    ]
+  },
+  {
+    "id": "expanded_027",
+    "category": "unclear",
+    "feedback": "Agent 0 demonstrated strong coordination.",
+    "counts": {},
+    "complete_metrics": [],
+    "gold_claims": [
+      {
+        "text": "Agent 0 demonstrated strong coordination.",
+        "status": "Unclear"
+      }
+    ]
+  },
+  {
+    "id": "expanded_028",
+    "category": "unclear",
+    "feedback": "Agent 0 was very helpful overall.",
+    "counts": {},
+    "complete_metrics": [],
+    "gold_claims": [
+      {
+        "text": "Agent 0 was very helpful overall.",
+        "status": "Unclear"
+      }
+    ]
+  },
+  {
+    "id": "expanded_029",
+    "category": "unclear",
+    "feedback": "Agent 0 displayed outstanding judgment.",
+    "counts": {},
+    "complete_metrics": [],
+    "gold_claims": [
+      {
+        "text": "Agent 0 displayed outstanding judgment.",
+        "status": "Unclear"
+      }
+    ]
+  },
+  {
+    "id": "expanded_030",
+    "category": "unclear",
+    "feedback": "Agent 0 maintained great morale.",
+    "counts": {},
+    "complete_metrics": [],
+    "gold_claims": [
+      {
+        "text": "Agent 0 maintained great morale.",
+        "status": "Unclear"
+      }
+    ]
+  },
+  {
+    "id": "expanded_031",
+    "category": "missing_evidence",
+    "feedback": "Agent 0 added onions to the pot.",
+    "counts": {
+      "onions_added": 0
+    },
+    "complete_metrics": [],
+    "gold_claims": [
+      {
+        "text": "Agent 0 added onions to the pot.",
+        "status": "Unclear"
+      }
+    ]
+  },
+  {
+    "id": "expanded_032",
+    "category": "missing_evidence",
+    "feedback": "Agent 0 delivered a soup.",
+    "counts": {
+      "soups_delivered": 0
+    },
+    "complete_metrics": [],
+    "gold_claims": [
+      {
+        "text": "Agent 0 delivered a soup.",
+        "status": "Unclear"
+      }
+    ]
+  },
+  {
+    "id": "expanded_033",
+    "category": "missing_evidence",
+    "feedback": "Agent 0 picked up soup.",
+    "counts": {
+      "soups_picked_up": 0
+    },
+    "complete_metrics": [],
+    "gold_claims": [
+      {
+        "text": "Agent 0 picked up soup.",
+        "status": "Unclear"
+      }
+    ]
+  },
+  {
+    "id": "expanded_034",
+    "category": "missing_evidence",
+    "feedback": "Agent 0 completed a useful handoff.",
+    "counts": {
+      "useful_handoffs": 0
+    },
+    "complete_metrics": [],
+    "gold_claims": [
+      {
+        "text": "Agent 0 completed a useful handoff.",
+        "status": "Unclear"
+      }
+    ]
+  },
+  {
+    "id": "expanded_035",
+    "category": "missing_evidence",
+    "feedback": "Agent 0 filled the pot.",
+    "counts": {
+      "pot_fill_events": 0
+    },
+    "complete_metrics": [],
+    "gold_claims": [
+      {
+        "text": "Agent 0 filled the pot.",
+        "status": "Unclear"
+      }
+    ]
+  },
+  {
+    "id": "expanded_036",
+    "category": "multiple_claims",
+    "feedback": "Agent 0 added onions to the pot and agent 0 delivered a soup.",
+    "counts": {
+      "onions_added": 0,
+      "soups_delivered": 1
+    },
+    "complete_metrics": [
+      "onions_added",
+      "soups_delivered"
+    ],
+    "gold_claims": [
+      {
+        "text": "Agent 0 added onions to the pot",
+        "status": "Contradicted"
+      },
+      {
+        "text": "Agent 0 delivered a soup",
+        "status": "Supported"
+      }
+    ]
+  },
+  {
+    "id": "expanded_037",
+    "category": "multiple_claims",
+    "feedback": "Agent 0 delivered a soup and agent 0 picked up soup.",
+    "counts": {
+      "soups_delivered": 0,
+      "soups_picked_up": 2
+    },
+    "complete_metrics": [
+      "soups_delivered",
+      "soups_picked_up"
+    ],
+    "gold_claims": [
+      {
+        "text": "Agent 0 delivered a soup",
+        "status": "Contradicted"
+      },
+      {
+        "text": "Agent 0 picked up soup",
+        "status": "Supported"
+      }
+    ]
+  },
+  {
+    "id": "expanded_038",
+    "category": "multiple_claims",
+    "feedback": "Agent 0 added onions to the pot and agent 0 showed excellent teamwork.",
+    "counts": {
+      "onions_added": 2
+    },
+    "complete_metrics": [
+      "onions_added"
+    ],
+    "gold_claims": [
+      {
+        "text": "Agent 0 added onions to the pot",
+        "status": "Supported"
+      },
+      {
+        "text": "Agent 0 showed excellent teamwork",
+        "status": "Unclear"
+      }
+    ]
+  },
+  {
+    "id": "expanded_039",
+    "category": "multiple_claims",
+    "feedback": "Agent 0 filled the pot and agent 0 delivered a soup.",
+    "counts": {
+      "pot_fill_events": 0,
+      "soups_delivered": 0
+    },
+    "complete_metrics": [
+      "pot_fill_events",
+      "soups_delivered"
+    ],
+    "gold_claims": [
+      {
+        "text": "Agent 0 filled the pot",
+        "status": "Contradicted"
+      },
+      {
+        "text": "Agent 0 delivered a soup",
+        "status": "Contradicted"
+      }
+    ]
+  },
+  {
+    "id": "expanded_040",
+    "category": "multiple_claims",
+    "feedback": "Agent 0 delivered a soup and agent 0 showed excellent teamwork.",
+    "counts": {
+      "soups_delivered": 1
+    },
+    "complete_metrics": [
+      "soups_delivered"
+    ],
+    "gold_claims": [
+      {
+        "text": "Agent 0 delivered a soup",
+        "status": "Supported"
+      },
+      {
+        "text": "Agent 0 showed excellent teamwork",
+        "status": "Unclear"
+      }
+    ]
+  }
+]
